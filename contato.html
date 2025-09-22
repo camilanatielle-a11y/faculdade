@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lar Amigo - Contato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <h1>ONG Lar Amigo</h1>
+      <nav aria-label="principal">
+        <ul class="menu">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="adote.html">Adote</a></li>
+          <li><a href="contato.html" aria-current="page">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="mt">Fale com a gente</h2>
+    <form class="form" action="#" method="post">
+      <label for="nome">Nome</label>
+      <input id="nome" name="nome" type="text" required>
+
+      <label for="email">E-mail</label>
+      <input id="email" name="email" type="email" required>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Quero adotar o Thor..."></textarea>
+
+      <fieldset class="fieldset">
+        <legend>Como prefere ser contatado?</legend>
+        <label><input type="radio" name="contato" value="email" checked> E-mail</label>
+        <label><input type="radio" name="contato" value="whatsapp"> WhatsApp</label>
+      </fieldset>
+
+      <label for="cidade">Cidade/UF</label>
+      <select id="cidade" name="cidade">
+        <option value="">Selecione</option>
+        <option>Brasília/DF</option>
+        <option>Goiânia/GO</option>
+        <option>Belo Horizonte/MG</option>
+      </select>
+
+      <label class="check"><input type="checkbox" required> Concordo com o contato da ONG</label>
+
+      <button class="btn" type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>&copy; 2025 ONG Lar Amigo • Instagram @laramigo • contato@laramigo.org</p>
+    </div>
+  </footer>
+</body>
+</html>

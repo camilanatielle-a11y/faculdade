@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ONG Lar Amigo: adoção responsável de cães e gatos. Conheça nossa missão, como ajudar, veja animais disponíveis e fale com a ONG." />
+  <title>ONG Lar Amigo — Início</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Topo / Menu -->
+  <header class="topo" role="banner">
+    <div class="container">
+      <h1>ONG Lar Amigo</h1>
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Início</a></li>
+          <li><a href="adote.html">Adote</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO: texto à esquerda + foto da família à direita -->
+    <section class="hero" aria-labelledby="herotitle">
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <h2 id="herotitle">Resgatamos, cuidamos e encontramos lares</h2>
+          <p>Somos uma ONG dedicada a dar uma segunda chance para cães e gatos. Conheça nosso trabalho e ajude como puder.</p>
+          <p class="hero-ctas">
+            <a class="btn" href="adote.html">Quero Adotar</a>
+            <a class="btn btn-ghost" href="contato.html">Quero Ajudar</a>
+          </p>
+        </div>
+        <figure class="hero-media">
+          <!-- Coloque a imagem em imagens/heroi.jpg -->
+          <img src="imagens/heroi.jpg" alt="Família com cachorro e gato, representando adoção responsável." />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Missão -->
+    <section class="section container" aria-labelledby="missao-title">
+      <h2 id="missao-title">Nossa Missão</h2>
+      <div class="missao-grid">
+        <div>
+          <p>A ONG Lar Amigo atua no resgate, reabilitação e encaminhamento para adoção responsável de cães e gatos. Acreditamos em transparência, cuidado e acompanhamento pós-adoção.</p>
+          <ul class="list-check">
+            <li><strong>Resgate &amp; cuidado:</strong> acolhimento, atendimento veterinário e socialização.</li>
+            <li><strong>Conscientização:</strong> campanhas de castração e guarda responsável.</li>
+            <li><strong>Adoção responsável:</strong> entrevista, orientação e acompanhamento.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como Ajudar (Doar • Voluntariar • Apadrinhar) -->
+    <section class="section container" aria-labelledby="ajudar-title">
+      <h2 id="ajudar-title">Como Ajudar</h2>
+      <p class="small">Você pode transformar a vida de um animal hoje mesmo:</p>
+
+      <div class="grid-3">
+        <article class="card-cta">
+          <div class="icon" aria-hidden="true">💚</div>
+          <h3>Doar</h3>
+          <p>Contribua com ração, medicamentos ou qualquer valor. Sua ajuda mantém os cuidados diários.</p>
+          <a class="btn" href="contato.html">Quero Doar</a>
+        </article>
+
+        <article class="card-cta">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>Voluntariar</h3>
+          <p>Participe das feiras de adoção, ajude com transporte e divulgação nas redes.</p>
+          <a class="btn" href="contato.html">Quero Ajudar</a>
+        </article>
+
+        <article class="card-cta">
+          <div class="icon" aria-hidden="true">🐾</div>
+          <h3>Apadrinhar</h3>
+          <p>Ajude nos custos de um animal específico e acompanhe sua recuperação de perto.</p>
+          <a class="btn" href="contato.html">Quero Apadrinhar</a>
+        </article>
+      </div>
+    </section>
+<section class="section container" aria-labelledby="depo-title">
+  <h2 id="depo-title">Depoimentos</h2>
+  <blockquote>“Adotamos a Lua e o acompanhamento da ONG foi excelente!” <cite>— Carla e Marcelo</cite></blockquote>
+  <blockquote>“Sou voluntária nas feiras e cada adoção é uma alegria.” <cite>— Bruna</cite></blockquote>
+</section>
+
+    <!-- Entrevista e Requisitos (ATPS) -->
+    <section class="section container" aria-labelledby="reqtitle">
+      <h2 id="reqtitle">Entrevista e Levantamento de Requisitos</h2>
+
+      <p><strong>Entrevistada:</strong> Coordenadora de Adoções (ONG Lar Amigo) — encontro realizado em 20/09/2025.</p>
+
+      <h3>Objetivos do Site</h3>
+      <ul>
+        <li>Divulgar animais com informações claras e foto.</li>
+        <li>Facilitar o primeiro contato de interessados (e-mail/WhatsApp).</li>
+        <li>Garantir navegação simples, acessível e responsiva.</li>
+      </ul>
+
+      <h3>Requisitos Funcionais (RF)</h3>
+      <ul>
+        <li><strong>RF01 — Catálogo de animais:</strong> cards com <em>foto, nome, idade, observação</em> e botão “Tenho interesse”.</li>
+        <li><strong>RF02 — Página de adoção:</strong> listagem em grade; itens clicáveis levam ao formulário de contato.</li>
+        <li><strong>RF03 — Formulário de contato:</strong> coletar <em>nome, e-mail, cidade/UF, mensagem</em> e preferência de contato.</li>
+        <li><strong>RF04 — Navegação consistente:</strong> menu com Início, Adote e Contato nas páginas.</li>
+        <li><strong>RF05 — Conteúdo institucional:</strong> missão e como ajudar na página inicial.</li>
+      </ul>
+
+      <h3>Requisitos Não Funcionais (RNF)</h3>
+      <ul>
+        <li><strong>RNF01 — Acessibilidade:</strong> alt nas imagens, foco visível, contraste adequado.</li>
+        <li><strong>RNF02 — Responsividade:</strong> layout adaptável para celular (≤540px), tablet e desktop.</li>
+        <li><strong>RNF03 — Desempenho:</strong> imagens otimizadas e CSS externo único.</li>
+        <li><strong>RNF04 — Usabilidade:</strong> linguagem simples, botões visíveis e feedback nos campos obrigatórios.</li>
+        <li><strong>RNF05 — Padrões Web:</strong> HTML válido e semântico.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape" role="contentinfo">
+    <div class="container">
+      <p>&copy; 2025 ONG Lar Amigo • Instagram @laramigo • contato@laramigo.org</p>
+    </div>
+  </footer>
+</body>
+</html>

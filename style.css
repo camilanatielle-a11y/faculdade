@@ -1,0 +1,154 @@
+/* ===== Paleta ===== */
+:root{
+  --verde:#2E7D32;
+  --verde-escuro:#1B5E20;
+  --azul:#1565C0;
+  --azul-escuro:#0D47A1;
+  --texto:#333333;
+  --fundo:#f8faf9;
+  --borda:#e5e7eb;
+}
+
+/* ===== Base ===== */
+*{ box-sizing:border-box; }
+body{
+  margin:0; font-family:Arial, Helvetica, sans-serif;
+  color:var(--texto); background:var(--fundo); line-height:1.6;
+}
+.container{ max-width:1080px; margin:0 auto; padding:0 16px; }
+.small{ font-size:13px; color:#555; }
+
+/* ===== Topo (faixa verde fixa) ===== */
+.topo{
+  background:var(--verde); color:#fff;
+  position:sticky; top:0; z-index:1000;
+  box-shadow:0 2px 6px rgba(0,0,0,.08);
+}
+.topo .container{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:12px 16px;
+}
+h1{ margin:0; font-size:22px; }
+.menu{ list-style:none; display:flex; gap:16px; margin:0; padding:0; }
+.menu a{
+  color:#fff; text-decoration:none; padding:8px 10px; border-radius:6px;
+}
+.menu a:hover, .menu a[aria-current="page"]{ background:var(--verde-escuro); }
+
+/* ===== Botões ===== */
+.btn{
+  display:inline-block; background:var(--verde); color:#fff;
+  text-decoration:none; padding:8px 12px; border-radius:8px;
+  transition: background .2s ease;
+}
+.btn:hover{ background:var(--verde-escuro); }
+.btn-ghost{
+  background:transparent; color:var(--azul);
+  border:1px solid var(--azul);
+}
+.btn-ghost:hover{ background:#eaf2ff; }
+
+/* ===== HERO (branco + foto menor à direita) ===== */
+.hero{
+  background:#fff; color:var(--texto);
+  padding:24px 0 32px;
+}
+.hero-grid{
+  display:grid; grid-template-columns:1.1fr 0.9fr;
+  gap:24px; align-items:center;
+}
+.hero h2{ font-size:26px; margin:0 0 10px 0; }
+.hero p{ margin:6px 0 12px 0; }
+.hero-ctas .btn{ margin-right:8px; }
+
+/* limitar tamanho da imagem do hero */
+.hero-media{ display:flex; justify-content:center; }
+.hero-media img{
+  width:100%; max-width:420px;   /* largura máxima */
+  height:260px;                  /* altura fixa menor */
+  object-fit:cover;              /* corta com elegância */
+  border-radius:12px;
+  border:1px solid var(--borda);
+  box-shadow:0 4px 12px rgba(0,0,0,.10);
+}
+
+/* ===== Seções em bloco branco ===== */
+.section{
+  background:#fff; border:1px solid var(--borda);
+  border-radius:12px; padding:20px; margin:24px 0;
+}
+.section h2{ margin-top:0; }
+
+/* ===== Lista com check (Missão) ===== */
+.list-check{ padding-left:0; list-style:none; }
+.list-check li{ position:relative; padding-left:22px; margin:6px 0; }
+.list-check li::before{
+  content:"✓"; position:absolute; left:0; top:0;
+  color:var(--verde); font-weight:bold;
+}
+
+/* ===== Cards “Como Ajudar” ===== */
+.grid-3{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.card-cta{
+  background:#fff; border:1px solid var(--borda); border-radius:14px;
+  padding:18px; display:flex; flex-direction:column; gap:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,.05);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card-cta:hover{ transform:translateY(-2px); box-shadow:0 8px 18px rgba(0,0,0,.10); }
+.icon{
+  width:52px; height:52px; display:grid; place-items:center;
+  border-radius:50%;
+  background:linear-gradient(135deg, var(--verde) 0%, var(--azul) 100%);
+  color:#fff; font-size:26px; box-shadow:0 2px 6px rgba(0,0,0,.15);
+}
+.card-cta h3{ margin:4px 0 2px; color:var(--verde-escuro); }
+
+/* ===== ADOÇÃO — cards menores, lado a lado ===== */
+.grid-cards{
+  display:grid;
+  grid-template-columns:repeat(4,1fr); /* 4 por linha no desktop */
+  gap:14px; margin:18px 0 32px;
+}
+.card{
+  background:#fff; border:1px solid var(--borda); border-radius:12px;
+  padding:10px; display:flex; flex-direction:column; gap:8px;
+  box-shadow:0 2px 6px rgba(0,0,0,.04);
+}
+.card img{
+  width:100%; height:160px; object-fit:cover;
+  border-radius:10px;
+}
+.card figcaption{ font-weight:700; font-size:14px; margin-top:6px; }
+.card p{ margin:0 0 8px 0; font-size:14px; }
+
+/* ===== Formulário (contato) ===== */
+.form{
+  background:#fff; border:1px solid var(--borda); border-radius:12px;
+  padding:16px; max-width:560px; margin:12px 0 42px;
+  display:grid; gap:10px;
+}
+.form input[type="text"], .form input[type="email"], .form input[type="tel"],
+.form select, .form textarea{
+  width:100%; padding:10px; border:1px solid var(--borda);
+  border-radius:8px; font-size:14px;
+}
+.fieldset{ border:1px dashed var(--borda); padding:8px 12px; border-radius:8px; }
+.check{ display:flex; align-items:center; gap:6px; }
+
+/* ===== Rodapé ===== */
+.rodape{
+  background:#111; color:#fff; padding:16px 0; margin-top:32px;
+}
+.rodape p{ margin:0; text-align:center; font-size:14px; }
+
+/* ===== Responsivo ===== */
+@media (max-width:900px){
+  .hero-grid{ grid-template-columns:1fr; }
+  .grid-3{ grid-template-columns:1fr; }
+  .grid-cards{ grid-template-columns:repeat(2,1fr); }
+}
+@media (max-width:540px){
+  .grid-cards{ grid-template-columns:1fr; }
+}
+
